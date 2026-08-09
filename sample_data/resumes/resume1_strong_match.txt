@@ -1,0 +1,33 @@
+Anita Sharma
+Email: anita.sharma@example.com | Phone: 9876543210
+
+Summary:
+Backend Software Engineer with 4 years of experience building scalable
+web services and REST APIs using Python and Django.
+
+Education:
+B.Tech in Computer Science, Anna University, 2020
+
+Skills:
+Python, Django, Flask, SQL, PostgreSQL, MongoDB, Docker, AWS, Git,
+REST API design, Microservices, CI/CD, Agile, Scrum, teamwork,
+communication
+
+Experience:
+Backend Engineer, TechNova Pvt Ltd (2021 - Present) - 4 years
+- Built and maintained REST APIs serving over 1 million requests/day
+  using Python and Django.
+- Migrated legacy services to a microservices architecture deployed on
+  AWS using Docker.
+- Worked with PostgreSQL and MongoDB for structured and unstructured
+  data storage.
+- Set up CI/CD pipelines with Jenkins to automate testing and deployment.
+- Collaborated closely with frontend engineers working on React
+  applications.
+- Participated actively in Agile and Scrum ceremonies and peer code
+  reviews.
+
+Projects:
+- Order Management System: Designed a microservices-based order
+  processing platform using Flask, PostgreSQL, and Redis, deployed on
+  AWS with Kubernetes.

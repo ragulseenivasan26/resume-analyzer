@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Resume Analyzer</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="page">
+
+  <header class="page__header">
+    <h1>Resume Analyzer</h1>
+    <p>Screen resumes against a job description — 100% client-side, nothing is uploaded anywhere.</p>
+  </header>
+
+  <!-- ===================== STEP 1: UPLOAD ===================== -->
+  <section class="card">
+    <div class="card__heading">
+      <span class="bar"></span>
+      <h2>1. Upload a job description and resumes</h2>
+    </div>
+    <p class="card__desc">Upload the job description once, then all the resumes you're screening for it.</p>
+
+    <div class="upload-row">
+      <div class="upload-box">
+        <p class="upload-box__label">Job Description</p>
+        <div class="upload-box__control">
+          <input type="file" id="jdFile" accept=".txt,.docx,.pdf" />
+          <span id="jdFileName" class="upload-box__filename">No file chosen</span>
+        </div>
+        <p class="upload-box__hint">.txt / .docx / .pdf — one file</p>
+      </div>
+
+      <div class="upload-box">
+        <p class="upload-box__label">Resumes</p>
+        <div class="upload-box__control">
+          <input type="file" id="resumeFiles" accept=".txt,.docx,.pdf" multiple />
+          <span id="resumeFileName" class="upload-box__filename">No files chosen</span>
+        </div>
+        <p class="upload-box__hint">.txt / .docx / .pdf — select multiple</p>
+      </div>
+    </div>
+
+    <details class="paste-toggle">
+      <summary>Or paste job description text instead</summary>
+      <textarea id="jdText" class="paste-toggle__textarea" placeholder="Paste the job description here..."></textarea>
+    </details>
+
+    <ul id="resumeList" class="resume-list"></ul>
+
+    <div class="submit-row">
+      <button type="button" id="analyzeBtn" class="btn btn--primary" disabled>Analyze Candidates</button>
+      <button type="button" id="loadSampleBtn" class="btn btn--ghost">Use sample data</button>
+      <p id="statusMsg" class="status-msg"></p>
+    </div>
+  </section>
+
+  <!-- ===================== STEP 2: RESULTS ===================== -->
+  <section id="resultsSection" class="card hidden">
+    <div class="card__heading">
+      <span class="bar"></span>
+      <h2>2. Ranked results</h2>
+    </div>
+    <div class="results__export">
+      <button type="button" id="exportJsonBtn" class="btn btn--ghost btn--small">Export JSON</button>
+      <button type="button" id="exportTextBtn" class="btn btn--ghost btn--small">Export Text</button>
+    </div>
+    <div id="resultsList" class="results-list"></div>
+  </section>
+
+</div>
+
+<template id="candidateTemplate">
+  <article class="result">
+    <div class="result__top">
+      <span class="result__rank"></span>
+      <span class="result__filename"></span>
+      <span class="result__verdict"></span>
+      <span class="result__score"></span>
+    </div>
+    <div class="result__metrics">
+      <div class="metric">
+        <span class="metric__label">Skills</span>
+        <div class="metric__bar"><div class="metric__fill metric__fill--skills"></div></div>
+        <span class="metric__value skill-value"></span>
+      </div>
+      <div class="metric">
+        <span class="metric__label">Experience</span>
+        <div class="metric__bar"><div class="metric__fill metric__fill--exp"></div></div>
+        <span class="metric__value exp-value"></span>
+      </div>
+      <div class="metric">
+        <span class="metric__label">Education</span>
+        <div class="metric__bar"><div class="metric__fill metric__fill--edu"></div></div>
+        <span class="metric__value edu-value"></span>
+      </div>
+    </div>
+    <div class="result__skills">
+      <div>
+        <p class="result__skills-title result__skills-title--matched">Matched</p>
+        <p class="matched-skills"></p>
+      </div>
+      <div>
+        <p class="result__skills-title result__skills-title--missing">Missing</p>
+        <p class="missing-skills"></p>
+      </div>
+    </div>
+    <div class="result__meta">
+      <span class="exp-meta"></span>
+      <span class="edu-meta"></span>
+    </div>
+  </article>
+</template>
+
+<script src="inflate.js"></script>
+<script src="docx-parser.js"></script>
+<script src="pdf-parser.js"></script>
+<script src="analyzer.js"></script>
+<script src="sample-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

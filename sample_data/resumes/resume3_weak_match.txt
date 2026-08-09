@@ -1,0 +1,22 @@
+Priya Nair
+Email: priya.nair@example.com | Phone: 9988776655
+
+Summary:
+Recent graduate interested in data analysis and business intelligence,
+with academic exposure to programming.
+
+Education:
+Bachelor's degree in Commerce, University of Delhi, 2024
+
+Skills:
+Excel, Power BI, SQL, communication, teamwork, problem solving
+
+Experience:
+Data Analyst Intern, FinCorp Analytics (6 months)
+- Created dashboards and reports using Power BI and Excel.
+- Wrote basic SQL queries to extract data for reporting.
+- Assisted senior analysts with data cleaning tasks.
+
+Projects:
+- Sales Trend Dashboard: Built a Power BI dashboard visualizing
+  quarterly sales trends for a mock retail dataset.

@@ -1,0 +1,25 @@
+Rahul Verma
+Email: rahul.verma@example.com | Phone: 9123456780
+
+Summary:
+Software developer with 2 years of experience, primarily focused on
+frontend development with some exposure to backend technologies.
+
+Education:
+B.Sc in Information Technology, Mumbai University, 2022
+
+Skills:
+JavaScript, React, HTML, CSS, Node.js, MongoDB, Git, teamwork,
+communication
+
+Experience:
+Frontend Developer, WebWorks Solutions (2022 - Present) - 2 years
+- Built responsive web interfaces using React and Redux.
+- Integrated frontend applications with REST APIs.
+- Used MongoDB for a few side projects requiring simple data storage.
+- Collaborated with backend engineers on API contracts.
+- Used Git for version control and participated in Agile sprints.
+
+Projects:
+- Portfolio Website Builder: A React-based tool allowing users to
+  generate personal portfolio sites, backed by a simple Node.js server.

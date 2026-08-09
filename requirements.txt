@@ -1,0 +1,8 @@
+# This project intentionally has NO dependencies.
+#
+# All functionality is implemented using only the Python Standard
+# Library (re, string, collections, os, json, argparse), as required
+# by the project constraints (no external packages, libraries, or
+# third-party APIs).
+#
+# Requires: Python 3.7+

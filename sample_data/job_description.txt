@@ -1,0 +1,27 @@
+Job Title: Backend Software Engineer
+
+We are looking for a Backend Software Engineer with 3+ years of experience
+to join our growing engineering team.
+
+Responsibilities:
+- Design, build, and maintain scalable backend services and REST APIs.
+- Write clean, efficient, and well-tested Python code.
+- Work with SQL and NoSQL databases such as PostgreSQL and MongoDB.
+- Deploy and manage services using Docker and AWS.
+- Collaborate with frontend engineers building React applications.
+- Participate in Agile / Scrum ceremonies and code reviews.
+
+Required Skills:
+- Strong proficiency in Python and SQL
+- Experience with Django or Flask
+- Familiarity with Docker, AWS, and CI/CD pipelines
+- Understanding of REST API design and microservices
+- Experience with Git and version control
+- Good communication and teamwork skills
+
+Preferred Qualifications:
+- Bachelor's degree (B.Tech / B.E.) in Computer Science or related field
+- Experience with MongoDB and Redis
+- Exposure to Kubernetes and Jenkins
+
+Minimum 3 years of relevant industry experience required.
